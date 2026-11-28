@@ -6,8 +6,9 @@ targets:
   SNKONEStudio:
     type: application
     platform: iOS
-    sources: [Sources]
-    settings:
+    sources:
+      - Studio.swift
+      - FeedVision.swift    settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.snkone.studio
         PRODUCT_NAME: SNKONEStudio
